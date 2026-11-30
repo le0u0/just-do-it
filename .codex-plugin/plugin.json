@@ -1,6 +1,6 @@
 {
   "name": "just-do-it",
-  "version": "4.0.1",
+  "version": "4.1.0",
   "description": "Independent skills and pipeline flow for ticket-driven development: setup, research, plan, work, test, review, fix.",
   "author": {
     "name": "Leo Ho"
