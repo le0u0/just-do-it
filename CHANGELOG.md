@@ -1,5 +1,19 @@
 # Changelog
 
+## [4.1.0](https://github.com/le0u0/just-do-it/compare/v4.0.1...v4.1.0) (2026-11-30)
+
+
+### Features
+
+* add Cursor plugin support ([66b5cc2](https://github.com/le0u0/just-do-it/commit/66b5cc210570db36fd012e945f19937b5fddcf09))
+* add Cursor support and split host dispatch ([9e838d2](https://github.com/le0u0/just-do-it/commit/9e838d20b48e676c60c7a6d621f6ceba104b808e))
+
+
+### Bug Fixes
+
+* complete Cursor pipeline dispatch ([ca4cded](https://github.com/le0u0/just-do-it/commit/ca4cdede54436dee84cb802570e753dd889d0bae))
+* use assigned worktrees for Cursor dispatch ([209ef4c](https://github.com/le0u0/just-do-it/commit/209ef4cedfd5427f97b28b9e3fde45df375881e2))
+
 ## [4.0.1](https://github.com/le0u0/just-do-it/compare/v4.0.0...v4.0.1) (2026-11-27)
 
 
